@@ -1,5 +1,4 @@
-# Endpoints
-This api has endpoint like below.
+This api has endpoints like below.
 We referred [sonolus official wiki](https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Server), and extended for making more useful.
 
 ### General endpoint
