@@ -8,52 +8,52 @@ When user upload new content, also use these endpoints.
   - GET /
 - /backgrounds
   - GET /list
-  - POST PATCH GET /<backgroundName>
+  - POST PATCH GET /backgroundName
 - /effects
   - GET /list
-  - POST PATCH GET /<effectName>
+  - POST PATCH GET /effectName
 - /engines
   - GET /list
-  - POST PATCH GET /<engineName>
+  - POST PATCH GET /engineName
 - /levels
   - GET /list
-  - POST PATCH GET /<levelName>
+  - POST PATCH GET /levelName
 - /particles
   - GET /list
-  - POST PATCH GET /<particleName>
+  - POST PATCH GET /particleName
 - /skins
   - GET /list
-  - POST PATCH GET /<skinName>
+  - POST PATCH GET /skinName
 - /users
   - GET /list
-  - PATCH GET /<userName>
+  - PATCH GET /userName
 
 ### Testing endpoint
 This api has feature for testing, before user make their generated content public.
 This testId is defined in user data, and changeable anytime.
-NOTE: /<content>/<contentName> must exists, sonolus uses inputted server address as top directory.
+NOTE: /content/contentName must exists, sonolus uses inputted server address as top directory.
 
 - /tests/<testId>
   - /info
     - GET /
   - /backgrounds
     - GET /list
-    - GET /<backgroundName>
+    - GET /backgroundName
   - /effects
     - GET /list
-    - GET /<effectName>
+    - GET /effectName
   - /engines
     - GET /list
-    - GET /<engineName>
+    - GET /engineName
   - /levels
     - GET /list
-    - GET /<levelName>
+    - GET /levelName
   - /particles
     - GET /list
-    - GET /<particleName>
+    - GET /particleName
   - /skins
     - GET /list
-    - GET /<skinName>
+    - GET /skinName
 
 ### User separated endpoint
 This api has feature for filter content.
@@ -66,19 +66,19 @@ NOTE: /<content>/<contentName> must exists, sonolus uses inputted server address
     - GET /
   - /backgrounds
     - GET /list
-    - GET /<backgroundName>
+    - GET /backgroundName
   - /effects
     - GET /list
-    - GET /<effectName>
+    - GET /effectName
   - /engines
     - GET /list
-    - GET /<engineName>
+    - GET /engineName
   - /levels
     - GET /list
-    - GET /<levelName>
+    - GET /levelName
   - /particles
     - GET /list
-    - GET /<particleName>
+    - GET /particleName
   - /skins
     - GET /list
-    - GET /<skinName>
+    - GET /skinName
