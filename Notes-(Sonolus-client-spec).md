@@ -19,3 +19,7 @@ I first thought like below.<br>
 But it actually like below.<br>
 `{item:{}, description:'test', recommend:[]}`<br>
 You need to parse description if description field exists in content model for database.<br>
+
+### Not following redirect
+If you separate endpoints like `/tests/<testId>/levels` or `/users/<userId>levels`, you 'll want to redirect the requests to top level `/levels`.
+But unfortunately, this client not support it. It justs raise error dialog if you respond with HTTP 301 or 302 redirects.
