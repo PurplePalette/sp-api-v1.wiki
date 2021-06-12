@@ -31,9 +31,9 @@ When user upload new content, also use these endpoints.
 ### Testing endpoint
 This api has feature for testing, before user make their generated content public.
 This testId is defined in user data, and changeable anytime.
-NOTE: /content/contentName must exists, sonolus uses inputted server address as top directory.
+NOTE: /content/contentName must be existed, since sonolus uses inputted server address as top directory.
 
-- /tests/<testId>
+- /tests/testId
   - /info
     - GET /
   - /backgrounds
@@ -55,13 +55,13 @@ NOTE: /content/contentName must exists, sonolus uses inputted server address as 
     - GET /list
     - GET /skinName
 
-### User separated endpoint
+### User filtered endpoint
 This api has feature for filter content.
 This endpoint filter the contents by specified userId.
 It just filter contents and no other differences from general endpoint.
-NOTE: /<content>/<contentName> must exists, sonolus uses inputted server address as top directory.
+NOTE: /content/contentName must be existed, since sonolus uses inputted server address as top directory.
 
-- /users/<userId>
+- /users/userId
   - /info
     - GET /
   - /backgrounds
