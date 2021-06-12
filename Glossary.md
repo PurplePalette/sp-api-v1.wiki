@@ -21,3 +21,9 @@ But... it is more fun, doesn't it?
 It named `name` but actually I used it as unique id.
 And it can only contains alphabets and numbers.
 User can still use non-alphabets characters to `title`.
+
+### sweet-potato / potato
+sweet-potato is our website name for publish sonolus content easily.
+potato is generated server stub of this api, and abbreviation of sweet-potato.
+#### Why it named so?
+Our team name includes purple, and I chose purple related thing to project name.
