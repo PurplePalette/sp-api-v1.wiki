@@ -15,5 +15,6 @@ After you follow these steps, you don't need to pay for development.
 
 ## Notes
 - **Whole data will destoryed after shutdown emulator**
+- **Emulator can not veirfy JWT token(it can't use with in-dev frontend)**
 - This only works for testing, since this ignore user authorization to run test.
   - Since firebase-admin-sdk at go doesn't support to parse custom token generated in emulator(for now)
